@@ -5,6 +5,10 @@ let
   inherit (pkgs) lib stdenv;
 in
 pkgs.mkShell {
+  buildInputs = [
+    pkgs.bazel
+  ];
+
   NIX_LD_LIBRARY_PATH = lib.makeLibraryPath [
     pkgs.bazel_7
   ];
