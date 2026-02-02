@@ -20,6 +20,7 @@
             bazel-buildtools
             nix
             git
+            gcc
           ];
         };
       }
