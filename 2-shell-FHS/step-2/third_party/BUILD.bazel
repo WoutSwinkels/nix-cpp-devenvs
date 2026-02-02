@@ -1,0 +1,11 @@
+package(default_visibility = ["//visibility:public"])
+
+cc_library(
+    name = "zlib",
+    hdrs = [
+        "include/zlib.h",
+        "include/zconf.h"
+    ],
+    includes = ["include"],
+    linkopts = ["-L/usr/lib", "-lz"],
+)

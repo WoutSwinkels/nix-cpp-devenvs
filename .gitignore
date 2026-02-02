@@ -1,0 +1,6 @@
+**/.direnv/
+**/.devenv/
+.devenv.flake.nix
+devenv.lock
+bazel-*
+**/MODULE.bazel.lock

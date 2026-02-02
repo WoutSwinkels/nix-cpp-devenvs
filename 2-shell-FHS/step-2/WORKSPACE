@@ -1,0 +1,5 @@
+new_local_repository(
+    name = "system_zlib",
+    path = "/usr",
+    build_file = "//third_party:BUILD.bazel",
+)

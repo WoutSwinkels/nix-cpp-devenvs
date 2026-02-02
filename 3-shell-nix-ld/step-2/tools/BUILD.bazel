@@ -1,0 +1,9 @@
+package(default_visibility = ["//visibility:public"])
+
+genrule(
+    name = "build-info-h",
+    srcs = ["gen-build-info.py"],
+    outs = ["build-info.h"],
+    cmd = "$(location gen-build-info.py) > $@",
+    tools = ["gen-build-info.py"],
+)

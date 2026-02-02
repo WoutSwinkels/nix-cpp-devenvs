@@ -1,0 +1,9 @@
+cc_binary(
+    name = "hello",
+    srcs = [
+        "main.cpp",
+        "//tools:build-info-h"
+    ],
+    linkopts = ["-lz"],
+    includes = ["../tools"],
+)
